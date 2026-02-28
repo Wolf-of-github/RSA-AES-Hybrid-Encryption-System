@@ -1,0 +1,47 @@
+# =========================
+# Private Keys (DO NOT COMMIT)
+# =========================
+*.prv
+
+# =========================
+# Generated Public Keys (optional)
+# =========================
+*.pub
+
+# =========================
+# Encrypted Output Files
+# =========================
+*.cip
+
+# =========================
+# Test / Sample Plaintext Files
+# =========================
+message*.txt
+
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# macOS / Windows junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary Office Files
+# =========================
+~$*.docx
+
+# =========================
+# Virtual environments (if any later)
+# =========================
+venv/
+.env
+~$asgmt3 design.docx
+pgasgmt3 design.pdf
+pgasgmt3 design.docx
