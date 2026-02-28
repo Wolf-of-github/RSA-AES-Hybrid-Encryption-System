@@ -1,6 +1,6 @@
 # RSA–AES Hybrid Encryption System
 
-A small command-line project implementing a hybrid cryptographic system using RSA and AES for secure file encryption and decryption. Developed for CSCI 531 – Applied Cryptography (Spring 2025).
+A small command-line project implementing a hybrid cryptographic system using RSA and AES for secure file encryption and decryption. 
 
 ## Overview
 
@@ -11,8 +11,6 @@ This project demonstrates how hybrid encryption combines RSA (asymmetric encrypt
 - genkeys.py  
 - crypt.py  
 - README.md  
-
-(Generated keys, encrypted files, and test messages are not meant to be committed.)
 
 ## Key Generation (genkeys.py)
 
@@ -43,12 +41,9 @@ The program loads the RSA private key, reads the encrypted AES key and ciphertex
 - Hybrid encryption design  
 - Base64 encoding for secure storage  
 
-## Educational Scope
 
-This is an academic implementation designed to demonstrate how asymmetric and symmetric cryptography work together in hybrid encryption systems. It is intended for educational and demonstration purposes and is not production-hardened.
 
 ## Author
-
 Ishaan Apte  
 MS Computer Science  
 University of Southern California  
